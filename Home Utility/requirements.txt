@@ -1,0 +1,4 @@
+PyMuPDF>=1.24,<3
+numpy>=1.24
+opencv-python>=4.8,<5
+rapidocr-onnxruntime>=1.4,<2
