@@ -13,6 +13,15 @@ python "Home Utility\extract_oakville_hydro.py" "C:\path\to\Oakville Hydro invoi
 
 The script reads PDFs locally and writes each bill date, billing cycle, total electricity charges, and adjusted usage for meter OAK124748 to CSV.
 
+Enbridge Gas bill amounts and summed HST are in [Home Utility/enbridge_gas_2026.csv](Home%20Utility/enbridge_gas_2026.csv). To regenerate them from invoice PDFs:
+
+```powershell
+python -m pip install PyMuPDF
+python "Home Utility\extract_enbridge_gas.py" "E:\path\to\Enbridge invoices"
+```
+
+The extractor sums every HST line on each bill.
+
 The Bell monthly cost and HST for Zhiyong Yang's line are in [Cell Phone/bell_2026_zhiyong_yang.csv](Cell%20Phone/bell_2026_zhiyong_yang.csv). December's pre-tax cost includes additional device-related charges on that invoice. To regenerate the CSV from Bell invoices, install the dependencies and run:
 
 ```powershell
