@@ -45,3 +45,11 @@ node "Amazon Invoices\run_amazon_invoices.mjs"
 ```
 
 By default, the runner reads `E:\Backup Offline\BI-TEK\Tax Return\2026\expence receipt\Online Order\Amazon\Amazon Invoice List.csv` and saves the finished PDFs next to it. Use `--csv`, `--output`, `--port`, or `--python` to override the defaults. Failed orders are reported individually, and the runner exits with a non-zero status if any invoice fails.
+
+To add preliminary Company, Rental, Personal, and Review labels to an Amazon order-history CSV without changing the source file:
+
+```powershell
+python "Amazon Invoices\categorize_amazon_orders.py" "E:\path\to\amazon_order_history_2026.csv"
+```
+
+The script writes a `_categorized.csv` copy with a category reason and review flag. Use `--overwrite` to replace an existing output. Labels are heuristic, follow the user's stated rules, and do not determine tax deductibility.
