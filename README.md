@@ -12,3 +12,10 @@ python "Home Utility\extract_oakville_hydro.py" "C:\path\to\Oakville Hydro invoi
 ```
 
 The script reads PDFs locally and writes each bill date, billing cycle, total electricity charges, and adjusted usage for meter OAK124748 to CSV.
+
+The Bell monthly cost and HST for Zhiyong Yang's line are in [Cell Phone/bell_2026_zhiyong_yang.csv](Cell%20Phone/bell_2026_zhiyong_yang.csv). December's pre-tax cost includes additional device-related charges on that invoice. To regenerate the CSV from Bell invoices, install the dependencies and run:
+
+```powershell
+python -m pip install -r "Cell Phone\requirements.txt"
+python "Cell Phone\extract_bell_line.py" "E:\path\to\Bell invoices"
+```
